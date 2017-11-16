@@ -1,6 +1,3 @@
-# lain ci系统解析
-***
-
 ### 整体架构图:
 ### ![images](https://github.com/lichao-mobanche/lain/blob/master/ci%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84.png)
 * 将jenkins直接部署在物理机上，同时使用virtual box启动三个虚拟机模拟lain集群的三个节点。
